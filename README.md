@@ -21,7 +21,6 @@ Hey there! 👋 I'm **Midnight** (he/him), a passionate Rust and C# developer di
 
 ## 📫 Get in Touch
 - Email: [midnight@plutoscripts.com](mailto:midnight@plutoscripts.com)
-- GitHub: [MCMidnight](https://github.com/MCMidnight)
 - Pronouns: **he/him**
 
 ---
