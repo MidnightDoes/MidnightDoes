@@ -55,7 +55,7 @@ I'm a **Rust** and **C#** developer spending most of my time building games and 
 
 ## What I'm Building & Learning
 
-- **Core Maintainer at [PumpkinMC](https://github.com/Pumpkin-MC/Pumpkin):** Helping build and maintain core systems.
+- **Core Maintainer at [PumpkinMC](https://github.com/Pumpkin-MC/Pumpkin)**
 - **Custom Game Engine:** Working on my own game engine on the side for future games—planning to open-source it once it hits a place I'm happy with.
 - **Learning Rust 🦀:** Diving deeper into systems programming and low-level patterns across active projects.
 - **Open Source:** Keeping an eye out for cool open-source projects I can jump in and support.
