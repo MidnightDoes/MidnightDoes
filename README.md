@@ -1,3 +1,4 @@
+- This is still a **Work In Progress**, but it does look a lot better now and has a lot more actual information about me.
 # Hey there! I'm Midnight
 
 <p align="left">
