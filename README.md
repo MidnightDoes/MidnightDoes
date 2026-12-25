@@ -68,11 +68,11 @@ I'm a **Rust** and **C#** developer spending most of my time building games and 
 
 <p align="center">
   <img height="185px" src="https://streak-stats.demolab.com/?user=MidnightDoes&theme=dark&show_icons=true&hide_border=true" alt="Midnight's GitHub Streak" />
-  <img height="185px" src="https://github-readme-stats.shion.dev/api?username=MidnightDoes&theme=dark&hide=stars&show=reviews,answered,prs_merged,prs_merged_percentage&hide_border=true&include_all_commits=true&show_icons=true&count_private=true" alt="Midnight's GitHub Stats" />
+  <img height="185px" src="./profile/stats.svg" alt="Midnight's GitHub Stats" />
 </p>
 
 <p align="center">
-  <img height="185px" src="https://github-readme-stats.shion.dev/api/top-langs/?username=MidnightDoes&theme=dark&hide_border=true&show_icons=true&layout=compact&langs_count=8" alt="Top Languages" />
+  <img height="185px" src="./profile/top-langs.svg" alt="Top Languages" />
 </p>
 
 ---
@@ -95,4 +95,4 @@ I'm a **Rust** and **C#** developer spending most of my time building games and 
 
 ---
 
-<sub>Last updated: December 18, 2026</sub>
+<sub>Last updated: December 25, 2026</sub>
