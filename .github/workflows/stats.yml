@@ -2,7 +2,7 @@ name: Update GitHub Stats
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 1 * * *"
   workflow_dispatch:
 
 permissions:
@@ -13,15 +13,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
-      - uses: stats-organization/github-readme-stats-action@v2
+      - name: Generate stats card (public only)
+        uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=MidnightDoes&theme=dark&hide=stars&show=reviews,answered,prs_merged,prs_merged_percentage&hide_border=true&include_all_commits=true&show_icons=true&count_private=true
+          options: username=MidnightDoes&theme=dark&hide=stars&hide_border=true&include_all_commits=true&show_icons=true
+          token: ${{ secrets.GITHUB_TOKEN }}
           path: profile/stats.svg
-      - uses: stats-organization/github-readme-stats-action@v2
+      - name: Generate top langs card (includes private repos)
+        uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
           options: username=MidnightDoes&theme=dark&hide_border=true&show_icons=true&layout=compact&langs_count=8
+          token: ${{ secrets.STATS_PAT }}
           path: profile/top-langs.svg
       - name: Commit and push updated stats
         run: |
